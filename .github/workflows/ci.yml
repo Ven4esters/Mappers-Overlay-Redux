@@ -32,7 +32,7 @@ jobs:
           python-version: "3.12"
       # uv ставит зависимости параллельно и с дисковым кэшем: тот же набор за секунды.
       # Кэш каталога uv ведёт сам экшен (свой на каждую ОС), поэтому путь не задаём.
-      - uses: astral-sh/setup-uv@v6
+      - uses: astral-sh/setup-uv@v7
         with:
           enable-cache: true
       - name: Зависимости
@@ -63,7 +63,7 @@ jobs:
             { sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends $libs; }
       # uv ставит зависимости параллельно и с дисковым кэшем: тот же набор за секунды.
       # Кэш каталога uv ведёт сам экшен (свой на каждую ОС), поэтому путь не задаём.
-      - uses: astral-sh/setup-uv@v6
+      - uses: astral-sh/setup-uv@v7
         with:
           enable-cache: true
       - name: Зависимости
@@ -120,7 +120,7 @@ jobs:
           python-version: "3.12"
       # uv ставит зависимости параллельно и с дисковым кэшем: тот же набор за секунды.
       # Кэш каталога uv ведёт сам экшен (свой на каждую ОС), поэтому путь не задаём.
-      - uses: astral-sh/setup-uv@v6
+      - uses: astral-sh/setup-uv@v7
         with:
           enable-cache: true
       - name: Зависимости
@@ -145,7 +145,7 @@ jobs:
           python-version: "3.12"
       # uv ставит зависимости параллельно и с дисковым кэшем: тот же набор за секунды.
       # Кэш каталога uv ведёт сам экшен (свой на каждую ОС), поэтому путь не задаём.
-      - uses: astral-sh/setup-uv@v6
+      - uses: astral-sh/setup-uv@v7
         with:
           enable-cache: true
       - name: Пакет без зависимостей (нужна только версия)
@@ -172,7 +172,7 @@ jobs:
           python-version: "3.12"
       # uv ставит зависимости параллельно и с дисковым кэшем: тот же набор за секунды.
       # Кэш каталога uv ведёт сам экшен (свой на каждую ОС), поэтому путь не задаём.
-      - uses: astral-sh/setup-uv@v6
+      - uses: astral-sh/setup-uv@v7
         with:
           enable-cache: true
       - name: Зависимости
@@ -204,7 +204,7 @@ jobs:
           python-version: "3.12"
       # uv ставит зависимости параллельно и с дисковым кэшем: тот же набор за секунды.
       # Кэш каталога uv ведёт сам экшен (свой на каждую ОС), поэтому путь не задаём.
-      - uses: astral-sh/setup-uv@v6
+      - uses: astral-sh/setup-uv@v7
         with:
           enable-cache: true
       - name: Зависимости
